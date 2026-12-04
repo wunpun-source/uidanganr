@@ -1,0 +1,13 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "dro\models\other\other_UI_Stand_Platform\line"
+
+
+"$phong" "0" "$phongexponent" "15" "$phongboost" "1" "$lightwarptexture" "dro\models\other\other_UI_Stand_Platform\lightwarp" 
+"$phongfresnelranges" "[2 1 5]" "$halflambert" "1" 
+"$rimlight" "1"
+"$rimlightexponent" "4"
+"$rimlightboost" "2"
+	"$alpha" "1"
+	"$translucent" "1"
+}

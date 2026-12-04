@@ -1,0 +1,14 @@
+"UnlitGeneric"
+{
+	"$basetexture" "dro/sprites/user_decoration/avatar/popcat"
+
+	"Proxies"
+    {
+        "AnimatedTexture"
+        {
+            "animatedtexturevar" "$basetexture"
+            "animatedtextureframenumvar" "$frame"
+            "animatedtextureframerate" "5"
+        }
+    }
+}

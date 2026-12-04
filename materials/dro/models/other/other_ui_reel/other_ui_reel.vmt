@@ -1,0 +1,13 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "dro\models\other\other_UI_reel\other_UI_reel"
+	"$bumpmap" "dro\models\other\other_UI_reel\other_UI_reeln"
+	"$surfaceprop" "wood"
+
+	"$envmap" "env_cubemap"
+	"$envmapmask" "dro\models\other\other_UI_reel\other_UI_reels"
+	"$envmaptint" "[0.80 0.80 0.80]"
+	"$fresnelreflection" 0.95
+	"$halflambert" 1
+
+}
